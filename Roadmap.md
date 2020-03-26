@@ -4,7 +4,6 @@ please convert to issues to discuss
 - tanks follow breadcrumbs.
 - upgrades should be in levels
 - separate chasis, turret, armor and battery.
-- when death, spawn items with 30% (can be tuned) of total xp in one department.
 - can stack onto current hand by touching same part.
 - throwing items a small distance
 - player can invest into upgrading tank factories
@@ -45,10 +44,6 @@ please convert to issues to discuss
 - drop them, scatter them, make a mess
 - remove tool tip text
 - use graphic to note upgrade level
-
-# when death, spawn items with 30% (can be tuned) of total xp in one department.
-
-- simple balancing point
 
 # can stack onto current hand by touching same part.
 
