@@ -7,6 +7,7 @@ please convert to issues to discuss
 - can stack onto current hand by touching same part.
 - throwing items a small distance
 - player can invest into upgrading tank factories
+- upgrade stashs from risk of rain
 
 
 
@@ -64,3 +65,10 @@ old behaviour:
       - throw at aimed direction and resume moving in said direction
     - if release direction and then release c
       - drop in place
+
+# Upgrade stashes
+
+- Borrowed from Risk of Rain
+- throw in whatever item and trade total xp to draw a random item
+- shrines that trades specified item with specified item of lower xp
+- crafting bench that combines items into a unique item
